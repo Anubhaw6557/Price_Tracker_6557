@@ -1,0 +1,12 @@
+config*
+__pycache__
+
+*.html
+*.csv
+*.json
+*.jsonl
+*.jsonl.gz
+*.venv
+*.ipynb
+
+__pycache__
